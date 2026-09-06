@@ -7,9 +7,9 @@
       "request": "launch",
       "args": [],
       "stopAtEntry": false,
-      "externalConsole": true,
-      "cwd": "d:/Github/Assignments/DSA-L/Week-1",
-      "program": "d:/Github/Assignments/DSA-L/Week-1/build/Debug/outDebug",
+      "externalConsole": false,
+      "cwd": "/home/shanvi/Assignment/Assignment-DSA-L/Week-4",
+      "program": "/home/shanvi/Assignment/Assignment-DSA-L/Week-4/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
